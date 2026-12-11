@@ -1,0 +1,9 @@
+# EcoVision — Proposal, Prelim, Midterm, and Final Correction Log
+
+| Stage | Instructor Comment / Required Revision | Action Taken | Responsible Member | Location of Change | Status |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| Prelim | Establish Biodegradable, Non-Biodegradable (Recyclable & Residual), and Hazardous as the approved hierarchy | Updated all 4 lessons, 31 waste-item paths, CategoryTree, and Chapters 1–6 | Pateño & Pahilanag | `EcoVision.java`, Final Paper Ch. 1–6 | Completed |
+| Midterm | Integrate custom linear and non-linear data structures instead of relying solely on built-in Java collections | Implemented `CustomDynamicArray`, `CustomQueue`, `CustomHashTable` (with rehashing), `CategoryTree`, and `ConceptGraph` (BFS/DFS) | Pateño & Pahilanag | `EcoVision.java` (Custom DSA section), Ch. 3–4 | Completed |
+| Midterm | Fix quiz card stacking bug, menu button newline formatting, exit confirmation, and broken-glass item classification | Reused single quiz panel, replaced flat buttons with 4×2 interactive `RoundedCard` grid, added `confirmExit()` dialog, refined item to `"Clean glass jar"` | Pateño & Pahilanag | `EcoVision.java`, Table 9 (PR-02–PR-04) | Completed |
+| Final | Integrate searching, sorting, approved advanced technique, automated tests, and empirical JVM benchmarks | Added stable Merge Sort, Binary Search, `WastePrefixTrie` autocomplete with live suggestion chips & symbol-only guard (PR-05), 25-test suite, and OpenJDK 25.0.2 benchmarks | Pateño & Pahilanag | `EcoVision.java`, `docs/*.csv`, Ch. 4–5, IMRaD | Completed |
+| Final | Resolve APA 7th citation mismatches, diagram bugs, clipped tables, Abstract, TOC, and IMRaD manuscript | Verified 24/24 APA refs & 18/18 ACM IMRaD refs, re-rendered grid-free Figs. 1–11, formatted APA tables, added Abstract/TOC/Appendices & ACM two-column IMRaD | Pateño & Pahilanag | `EcoVision_Final_Paper_APA7.docx`, `EcoVision_IMRaD.docx` | Completed |

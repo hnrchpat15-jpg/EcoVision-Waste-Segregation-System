@@ -1,0 +1,6 @@
+n,Queue_EnqueueDequeue_Mean_ms,Queue_SD_ms,LinearSearch_Mean_us,LinearSearch_SD_us,BinarySearch_Mean_us,BinarySearch_SD_us,HashLookup_Mean_us,HashLookup_SD_us,TreeTraversal_Mean_ms,TreeTraversal_SD_ms,MergeSort_Mean_ms,MergeSort_SD_ms,TriePrefix_Mean_us,TriePrefix_SD_us
+100,0.068,0.046,23.4,4.1,0.619,0.125,0.130,0.014,0.343,0.173,0.174,0.031,3.427,0.565
+1000,0.453,0.291,284.2,39.9,0.262,0.069,0.129,0.047,0.725,0.227,2.946,1.197,0.797,0.307
+5000,0.500,0.096,474.6,493.8,0.254,0.050,0.026,0.007,1.617,0.923,9.508,2.280,0.842,0.157
+10000,1.688,0.920,259.1,123.8,0.292,0.068,0.028,0.008,3.049,2.909,18.886,2.513,0.540,0.157
+50000,7.693,1.781,2385.3,482.1,0.417,0.066,0.038,0.011,11.380,1.325,161.289,14.760,0.602,0.152
